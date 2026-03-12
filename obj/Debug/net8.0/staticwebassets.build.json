@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "dVwffxG9JDJ+5gT/CgFIB5UqTj3oFcEabaQV7TZQp6s=",
+  "Source": "InvoiceApp",
+  "BasePath": "_content/InvoiceApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "InvoiceApp\\wwwroot",
+      "Source": "InvoiceApp",
+      "ContentRoot": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\",
+      "BasePath": "_content/InvoiceApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\index.html",
+      "SourceId": "InvoiceApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\",
+      "BasePath": "_content/InvoiceApp",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\script.js",
+      "SourceId": "InvoiceApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\",
+      "BasePath": "_content/InvoiceApp",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\styles.css",
+      "SourceId": "InvoiceApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\WORK\\Administrator\\Desktop\\test_t\\display_an_invoice\\wwwroot\\",
+      "BasePath": "_content/InvoiceApp",
+      "RelativePath": "styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    }
+  ]
+}
